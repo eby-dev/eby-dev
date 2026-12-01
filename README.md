@@ -35,7 +35,7 @@ ___
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-5%2C072%20hrs%2018%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-20.92%20million%20lines%20of%20code-blue?style=flat)
 
@@ -43,22 +43,21 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    12 hrs 13 mins      ██████████████████████░░░   87.64 % 
-Kotlin                   50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
-JavaScript               18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
-Markdown                 17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-Python                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Other                    13 hrs 52 mins      ███████████████████████░░   91.44 % 
+Kotlin                   43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
+Markdown                 17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
+Python                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+PowerShell               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 
 🐱‍💻 Projects: 
-testAndroid-MovieTMDB    9 hrs 11 mins       ████████████████░░░░░░░░░   65.79 % 
-testAndroid-TMDB         2 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
-watermarkktp             1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
-brighton-android         45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
-v3                       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+testAndroid-MovieTMDB    12 hrs 31 mins      █████████████████████░░░░   82.57 % 
+testAndroid-TMDB         1 hr 52 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
+brighton-android         45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
+eby-dev                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 ```
 
 
- Last Updated on 29/11/2026 23:16:46 UTC
+ Last Updated on 01/12/2026 07:49:07 UTC
 <!--END_SECTION:waka-->
 
 </details>
