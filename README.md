@@ -33,28 +33,31 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C072%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C072%20hrs%2032%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-20.98%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.02%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    15 hrs 14 mins      █████████████████████████   99.86 % 
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Other                    20 hrs 38 mins      █████████████████████████   98.87 % 
+JavaScript               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 🐱‍💻 Projects: 
-testAndroid-MovieTMDB    15 hrs 15 mins      █████████████████████████   99.89 % 
-gradle-lighthouse        0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
-flutter_offline_sync     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
-mobile-agent-testers     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+testAndroid-MovieTMDB    17 hrs 35 mins      █████████████████████░░░░   84.30 % 
+kopicica                 3 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+gradle-lighthouse        0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+flutter_offline_sync     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+mobile-agent-testers     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 
- Last Updated on 02/12/2026 14:48:06 UTC
+ Last Updated on 03/12/2026 19:00:47 UTC
 <!--END_SECTION:waka-->
 
 </details>
