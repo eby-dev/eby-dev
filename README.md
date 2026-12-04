@@ -33,31 +33,31 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C072%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C072%20hrs%2039%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.02%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.33%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    20 hrs 38 mins      █████████████████████████   98.87 % 
-JavaScript               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
-HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+Other                    21 hrs 39 mins      █████████████████████████   98.36 % 
+JavaScript               18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
+HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 🐱‍💻 Projects: 
-testAndroid-MovieTMDB    17 hrs 35 mins      █████████████████████░░░░   84.30 % 
-kopicica                 3 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
-gradle-lighthouse        0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
-flutter_offline_sync     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-mobile-agent-testers     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+testAndroid-MovieTMDB    13 hrs 41 mins      ████████████████░░░░░░░░░   62.22 % 
+kopicica                 7 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   32.25 % 
+ahmadabuhasan            1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+StackUp                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+connect-with-eby         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 ```
 
 
- Last Updated on 03/12/2026 19:00:47 UTC
+ Last Updated on 04/12/2026 23:57:39 UTC
 <!--END_SECTION:waka-->
 
 </details>
