@@ -33,31 +33,31 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C072%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C072%20hrs%2041%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.33%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.28%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    21 hrs 39 mins      █████████████████████████   98.36 % 
-JavaScript               18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
-HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Other                    26 hrs 18 mins      █████████████████████████   98.52 % 
+JavaScript               20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🐱‍💻 Projects: 
-testAndroid-MovieTMDB    13 hrs 41 mins      ████████████████░░░░░░░░░   62.22 % 
-kopicica                 7 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   32.25 % 
-ahmadabuhasan            1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
-StackUp                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
-connect-with-eby         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+testAndroid-MovieTMDB    13 hrs 41 mins      █████████████░░░░░░░░░░░░   51.29 % 
+kopicica                 7 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   26.58 % 
+ahmadabuhasan            5 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   21.52 % 
+StackUp                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+connect-with-eby         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 ```
 
 
- Last Updated on 04/12/2026 23:57:39 UTC
+ Last Updated on 05/12/2026 23:13:56 UTC
 <!--END_SECTION:waka-->
 
 </details>
