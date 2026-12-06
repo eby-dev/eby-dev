@@ -43,21 +43,21 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    26 hrs 18 mins      █████████████████████████   98.52 % 
-JavaScript               20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
-HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Other                    24 hrs 49 mins      █████████████████████████   98.43 % 
+JavaScript               20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🐱‍💻 Projects: 
-testAndroid-MovieTMDB    13 hrs 41 mins      █████████████░░░░░░░░░░░░   51.29 % 
-kopicica                 7 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   26.58 % 
-ahmadabuhasan            5 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   21.52 % 
-StackUp                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+testAndroid-MovieTMDB    12 hrs 12 mins      ████████████░░░░░░░░░░░░░   48.42 % 
+kopicica                 7 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   28.15 % 
+ahmadabuhasan            5 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
+StackUp                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 connect-with-eby         1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 ```
 
 
- Last Updated on 05/12/2026 23:13:56 UTC
+ Last Updated on 06/12/2026 23:23:40 UTC
 <!--END_SECTION:waka-->
 
 </details>
