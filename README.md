@@ -33,9 +33,9 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C072%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C076%20hrs%2015%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.45%20million%20lines%20of%20code-blue?style=flat)
 
@@ -43,22 +43,22 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    28 hrs 53 mins      █████████████████████████   98.37 % 
-JavaScript               20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
-Kotlin                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
-HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Other                    30 hrs 54 mins      ██████████████████████░░░   88.71 % 
+Kotlin                   2 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
+TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+JavaScript               20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+XML                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 
 🐱‍💻 Projects: 
-ahmadabuhasan            13 hrs 32 mins      ████████████░░░░░░░░░░░░░   46.12 % 
-testAndroid-MovieTMDB    8 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   28.82 % 
-kopicica                 7 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   24.17 % 
-StackUp                  7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
-testAndroid-TMDB         2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+ahmadabuhasan            13 hrs 32 mins      ██████████░░░░░░░░░░░░░░░   38.89 % 
+kopicica                 7 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
+testAndroid-MovieTMDB    6 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
+android-NewsApp          5 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
+testAndroid-TMDB         1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
 ```
 
 
- Last Updated on 08/12/2026 05:51:00 UTC
+ Last Updated on 09/12/2026 02:38:35 UTC
 <!--END_SECTION:waka-->
 
 </details>
