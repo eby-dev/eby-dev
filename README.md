@@ -33,32 +33,32 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C076%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C082%20hrs%2050%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.45%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.47%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    30 hrs 54 mins      ██████████████████████░░░   88.71 % 
-Kotlin                   2 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
-TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
-JavaScript               20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
-XML                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Other                    27 hrs 50 mins      ██████████████████░░░░░░░   72.99 % 
+Kotlin                   6 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+XML                      1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
+TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+Markdown                 36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 
 🐱‍💻 Projects: 
-ahmadabuhasan            13 hrs 32 mins      ██████████░░░░░░░░░░░░░░░   38.89 % 
-kopicica                 7 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
-testAndroid-MovieTMDB    6 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
-android-NewsApp          5 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-testAndroid-TMDB         1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+ahmadabuhasan            13 hrs 32 mins      █████████░░░░░░░░░░░░░░░░   35.53 % 
+android-NewsApp          10 hrs 46 mins      ███████░░░░░░░░░░░░░░░░░░   28.25 % 
+kopicica                 3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+testMobile-PIM           3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
+testAndroid-TMDB         2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
 ```
 
 
- Last Updated on 09/12/2026 02:38:35 UTC
+ Last Updated on 10/12/2026 06:56:44 UTC
 <!--END_SECTION:waka-->
 
 </details>
