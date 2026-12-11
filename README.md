@@ -33,7 +33,7 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C082%20hrs%2050%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C085%20hrs%2047%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
@@ -43,22 +43,22 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    27 hrs 50 mins      ██████████████████░░░░░░░   72.99 % 
-Kotlin                   6 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
-XML                      1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
-TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
-Markdown                 36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+Other                    28 hrs 23 mins      █████████████████░░░░░░░░   68.40 % 
+Kotlin                   6 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
+XML                      2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+Markdown                 1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
 
 🐱‍💻 Projects: 
-ahmadabuhasan            13 hrs 32 mins      █████████░░░░░░░░░░░░░░░░   35.53 % 
-android-NewsApp          10 hrs 46 mins      ███████░░░░░░░░░░░░░░░░░░   28.25 % 
-kopicica                 3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
-testMobile-PIM           3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
-testAndroid-TMDB         2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
+ahmadabuhasan            12 hrs 28 mins      ████████░░░░░░░░░░░░░░░░░   30.03 % 
+android-NewsApp          10 hrs 46 mins      ██████░░░░░░░░░░░░░░░░░░░   25.95 % 
+testMobile-AfindoINF     5 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
+testMobile-PIM           5 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
+testAndroid-TMDB         2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
 ```
 
 
- Last Updated on 10/12/2026 06:56:44 UTC
+ Last Updated on 11/12/2026 08:39:18 UTC
 <!--END_SECTION:waka-->
 
 </details>
