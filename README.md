@@ -43,22 +43,22 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    33 hrs 45 mins      ██████████████████░░░░░░░   70.65 % 
-Kotlin                   7 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
-XML                      2 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 % 
-Markdown                 1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
-TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+Other                    30 hrs 24 mins      █████████████████░░░░░░░░   68.48 % 
+Kotlin                   7 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.82 % 
+XML                      2 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.98 % 
+Markdown                 1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
+TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 
 🐱‍💻 Projects: 
-ahmadabuhasan            12 hrs 34 mins      ███████░░░░░░░░░░░░░░░░░░   26.32 % 
-android-NewsApp          10 hrs 46 mins      ██████░░░░░░░░░░░░░░░░░░░   22.55 % 
-testMobile-PIM           9 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
-testMobile-AfindoINF     6 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
-PIM                      3 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
+android-NewsApp          10 hrs 46 mins      ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
+ahmadabuhasan            9 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.77 % 
+testMobile-PIM           9 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
+testMobile-AfindoINF     6 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
+PIM                      3 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
 ```
 
 
- Last Updated on 12/12/2026 08:56:48 UTC
+ Last Updated on 13/12/2026 07:02:09 UTC
 <!--END_SECTION:waka-->
 
 </details>
