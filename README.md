@@ -33,9 +33,9 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C086%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C086%20hrs%2042%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.47%20million%20lines%20of%20code-blue?style=flat)
 
@@ -43,22 +43,22 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    30 hrs 24 mins      █████████████████░░░░░░░░   68.48 % 
-Kotlin                   7 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.82 % 
-XML                      2 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.98 % 
-Markdown                 1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
-TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
+Other                    24 hrs 11 mins      ████████████████░░░░░░░░░   63.48 % 
+Kotlin                   7 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
+XML                      2 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
+Markdown                 1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+TOML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
 
 🐱‍💻 Projects: 
-android-NewsApp          10 hrs 46 mins      ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
-ahmadabuhasan            9 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.77 % 
-testMobile-PIM           9 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
-testMobile-AfindoINF     6 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
-PIM                      3 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
+android-NewsApp          10 hrs 46 mins      ███████░░░░░░░░░░░░░░░░░░   28.27 % 
+testMobile-PIM           9 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   23.77 % 
+testMobile-AfindoINF     6 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
+PIM                      3 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+ahmadabuhasan            3 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 % 
 ```
 
 
- Last Updated on 14/12/2026 07:13:24 UTC
+ Last Updated on 15/12/2026 13:30:41 UTC
 <!--END_SECTION:waka-->
 
 </details>
