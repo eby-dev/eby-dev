@@ -37,28 +37,28 @@ ___
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-9-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-23.10%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-23.18%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    23 hrs 40 mins      █████████████████░░░░░░░░   68.42 % 
-Kotlin                   4 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
-XML                      1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-Markdown                 1 hr 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
-Dart                     36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+Other                    20 hrs 59 mins      █████████████████████░░░░   82.98 % 
+Kotlin                   1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+Markdown                 1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+Dart                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+XML                      29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
 
 🐱‍💻 Projects: 
-testMobile-PIM           14 hrs 3 mins       ██████████░░░░░░░░░░░░░░░   40.62 % 
-testMobile-AfindoINF     6 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.46 % 
-android-NewsApp          5 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.10 % 
-PIM                      4 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
-ahmadabuhasan            3 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
+testMobile-PIM           13 hrs 1 min        █████████████░░░░░░░░░░░░   51.47 % 
+testMobile-AfindoINF     5 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   20.46 % 
+PIM                      3 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
+ahmadabuhasan            3 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
+Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 ```
 
 
- Last Updated on 16/12/2026 08:13:29 UTC
+ Last Updated on 16/12/2026 23:40:57 UTC
 <!--END_SECTION:waka-->
 
 </details>
