@@ -35,7 +35,7 @@ ___
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-5%2C088%20hrs%2016%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-9-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-10-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.44%20million%20lines%20of%20code-blue?style=flat)
 
@@ -43,22 +43,22 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    20 hrs 10 mins      ██████████████████████░░░   89.22 % 
-Kotlin                   40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
-Astro                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
-JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
-CSS                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+Other                    20 hrs 3 mins       ███████████████████████░░   92.86 % 
+Astro                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+CSS                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+PHP                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
 
 🐱‍💻 Projects: 
-testMobile-PIM           14 hrs 31 mins      ████████████████░░░░░░░░░   64.25 % 
-ahmadabuhasan            5 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   22.90 % 
-PIM                      2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
-testMobile-AfindoINF     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
-devpocket-android        2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+testMobile-PIM           10 hrs 43 mins      ████████████░░░░░░░░░░░░░   49.67 % 
+ahmadabuhasan            10 hrs 18 mins      ████████████░░░░░░░░░░░░░   47.75 % 
+PIM                      26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+devpocket-android        2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+connect-with-eby         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 ```
 
 
- Last Updated on 17/12/2026 21:19:28 UTC
+ Last Updated on 18/12/2026 21:17:39 UTC
 <!--END_SECTION:waka-->
 
 </details>
