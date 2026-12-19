@@ -33,32 +33,14 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C088%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C089%20hrs%2015%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-10-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.44%20million%20lines%20of%20code-blue?style=flat)
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Other                    20 hrs 3 mins       ███████████████████████░░   92.86 % 
-Astro                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
-JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
-CSS                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
-PHP                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
-
-🐱‍💻 Projects: 
-testMobile-PIM           10 hrs 43 mins      ████████████░░░░░░░░░░░░░   49.67 % 
-ahmadabuhasan            10 hrs 18 mins      ████████████░░░░░░░░░░░░░   47.75 % 
-PIM                      26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
-devpocket-android        2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
-connect-with-eby         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
-```
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-23.74%20million%20lines%20of%20code-blue?style=flat)
 
 
- Last Updated on 18/12/2026 21:17:39 UTC
+ Last Updated on 19/12/2026 20:22:06 UTC
 <!--END_SECTION:waka-->
 
 </details>
