@@ -33,14 +33,32 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C089%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C090%20hrs%2011%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-10-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-23.74%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.37%20million%20lines%20of%20code-blue?style=flat)
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+Other                    27 hrs 58 mins      ██████████████████████░░░   88.84 % 
+Kotlin                   51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
+XML                      24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+Astro                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+
+🐱‍💻 Projects: 
+ahmadabuhasan            15 hrs 29 mins      ████████████░░░░░░░░░░░░░   49.22 % 
+testMobile-PIM           10 hrs 44 mins      █████████░░░░░░░░░░░░░░░░   34.10 % 
+Android-PointOfSale      4 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
+PIM                      27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+Android-QRBarcode        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+```
 
 
- Last Updated on 19/12/2026 20:22:06 UTC
+ Last Updated on 20/12/2026 20:45:15 UTC
 <!--END_SECTION:waka-->
 
 </details>
