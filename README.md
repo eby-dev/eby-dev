@@ -35,30 +35,30 @@ ___
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-5%2C090%20hrs%2011%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-15-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-14-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.38%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.47%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    33 hrs 44 mins      ███████████████████████░░   90.63 % 
-Kotlin                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
-XML                      24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
-Astro                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
-JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+Other                    35 hrs 49 mins      ███████████████████████░░   92.25 % 
+Kotlin                   46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+XML                      24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+Astro                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
 
 🐱‍💻 Projects: 
-ahmadabuhasan            13 hrs 51 mins      █████████░░░░░░░░░░░░░░░░   37.25 % 
-Android-PointOfSale      11 hrs 58 mins      ████████░░░░░░░░░░░░░░░░░   32.19 % 
-testMobile-PIM           10 hrs 43 mins      ███████░░░░░░░░░░░░░░░░░░   28.81 % 
-PIM                      26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
+Android-PointOfSale      19 hrs 5 mins       ████████████░░░░░░░░░░░░░   49.16 % 
+ahmadabuhasan            13 hrs 51 mins      █████████░░░░░░░░░░░░░░░░   35.71 % 
+testMobile-PIM           5 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
 Android-QRBarcode        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+quotesapp                2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 ```
 
 
- Last Updated on 21/12/2026 23:45:42 UTC
+ Last Updated on 22/12/2026 22:10:20 UTC
 <!--END_SECTION:waka-->
 
 </details>
