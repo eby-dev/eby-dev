@@ -33,32 +33,32 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C090%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C090%20hrs%2023%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-14-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-13-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.47%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.61%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    35 hrs 49 mins      ███████████████████████░░   92.25 % 
-Kotlin                   46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
-XML                      24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
-Astro                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
-JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+Other                    38 hrs 14 mins      ███████████████████████░░   92.28 % 
+Kotlin                   46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+XML                      24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
+Astro                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 
 🐱‍💻 Projects: 
-Android-PointOfSale      19 hrs 5 mins       ████████████░░░░░░░░░░░░░   49.16 % 
-ahmadabuhasan            13 hrs 51 mins      █████████░░░░░░░░░░░░░░░░   35.71 % 
-testMobile-PIM           5 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
-Android-QRBarcode        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
-quotesapp                2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Android-PointOfSale      23 hrs 42 mins      ██████████████░░░░░░░░░░░   57.22 % 
+ahmadabuhasan            13 hrs 51 mins      ████████░░░░░░░░░░░░░░░░░   33.45 % 
+testMobile-PIM           3 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
+Aplikasi-Login           6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Aplikasi-Login-01-starter4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 ```
 
 
- Last Updated on 22/12/2026 22:10:20 UTC
+ Last Updated on 23/12/2026 22:09:52 UTC
 <!--END_SECTION:waka-->
 
 </details>
