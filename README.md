@@ -35,7 +35,7 @@ ___
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-5%2C090%20hrs%2025%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-15-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-13-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.65%20million%20lines%20of%20code-blue?style=flat)
 
@@ -43,22 +43,22 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    37 hrs 9 mins       ████████████████████████░   94.54 % 
-Kotlin                   46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
-XML                      24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
-Git Config               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
-JavaScript               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Other                    32 hrs 47 mins      ████████████████████████░   96.58 % 
+Kotlin                   20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+Git Config               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+JavaScript               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+XML                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 
 🐱‍💻 Projects: 
-Android-PointOfSale      32 hrs 31 mins      █████████████████████░░░░   82.75 % 
-ahmadabuhasan            6 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.46 % 
-Aplikasi-Login           6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
-Aplikasi-Login-01-starter4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
-Android-QRBarcode        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Android-PointOfSale      33 hrs 38 mins      █████████████████████████   99.07 % 
+Aplikasi-Login           6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Aplikasi-Login-01-starter4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Android-QRBarcode        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+quotesapp                2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 ```
 
 
- Last Updated on 25/12/2026 22:11:26 UTC
+ Last Updated on 26/12/2026 20:58:17 UTC
 <!--END_SECTION:waka-->
 
 </details>
