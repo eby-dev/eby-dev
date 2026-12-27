@@ -33,7 +33,7 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C090%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C091%20hrs%206%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-13-blue?style=flat)
 
@@ -43,22 +43,22 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    32 hrs 47 mins      ████████████████████████░   96.58 % 
-Kotlin                   20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
-Git Config               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
-JavaScript               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
-XML                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+Other                    33 hrs 14 mins      ████████████████████████░   97.30 % 
+YAML                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+JavaScript               16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Markdown                 9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 🐱‍💻 Projects: 
-Android-PointOfSale      33 hrs 38 mins      █████████████████████████   99.07 % 
-Aplikasi-Login           6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Android-PointOfSale      32 hrs 22 mins      ████████████████████████░   94.72 % 
+ahmadabuhasan            1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 % 
+Aplikasi-Login           6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 Aplikasi-Login-01-starter4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
-Android-QRBarcode        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
-quotesapp                2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+SK-LaravelUntukPemula    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 
- Last Updated on 26/12/2026 20:58:17 UTC
+ Last Updated on 27/12/2026 21:34:00 UTC
 <!--END_SECTION:waka-->
 
 </details>
