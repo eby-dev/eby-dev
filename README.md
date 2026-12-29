@@ -33,9 +33,9 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C091%20hrs%2049%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C094%20hrs%2020%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-13-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-12-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.65%20million%20lines%20of%20code-blue?style=flat)
 
@@ -43,22 +43,22 @@ ___
 
 ```text
 💬 Programming Languages: 
-Other                    28 hrs 33 mins      ████████████████████████░   94.61 % 
-Kotlin                   39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
-YAML                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-JavaScript               16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
-Markdown                 12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+Other                    25 hrs 15 mins      █████████████████████░░░░   85.91 % 
+Kotlin                   1 hr 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
+Markdown                 25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+YAML                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+Groovy                   19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
 
 🐱‍💻 Projects: 
-Android-PointOfSale      24 hrs 57 mins      █████████████████████░░░░   82.68 % 
-ahmadabuhasan            3 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
-proyek-submission-mpk-2.11 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
-Aplikasi-Login           6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
-Aplikasi-Login-01-starter4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Android-PointOfSale      17 hrs 52 mins      ███████████████░░░░░░░░░░   60.76 % 
+ahmadabuhasan            3 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Android-forBeginners     3 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+proyek-submission-mpk-2.12 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
+started-Kotlin           1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
 ```
 
 
- Last Updated on 29/12/2026 01:09:56 UTC
+ Last Updated on 29/12/2026 22:56:35 UTC
 <!--END_SECTION:waka-->
 
 </details>
