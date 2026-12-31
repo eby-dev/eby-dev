@@ -33,32 +33,32 @@ ___
 <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C098%20hrs%208%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C099%20hrs%201%20min-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-9-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.65%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-25.92%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    25 hrs 33 mins      ███████████████████░░░░░░   76.73 % 
-Kotlin                   4 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-XML                      1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.94 % 
-TOML                     36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
-Markdown                 29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+Other                    23 hrs 48 mins      ██████████████████░░░░░░░   73.44 % 
+Kotlin                   4 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+XML                      1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+TOML                     36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+Markdown                 29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
 
 🐱‍💻 Projects: 
-Android-PointOfSale      13 hrs 14 mins      ██████████░░░░░░░░░░░░░░░   39.75 % 
-Android-forBeginners     5 hrs 35 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.77 % 
-Android-Fundamental      3 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
-ahmadabuhasan            3 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
-android-Intermediate     3 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
+Android-PointOfSale      8 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   25.49 % 
+android-Intermediate     6 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
+Android-forBeginners     5 hrs 35 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
+Android-Fundamental      4 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
+ahmadabuhasan            3 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
 ```
 
 
- Last Updated on 30/12/2026 23:25:44 UTC
+ Last Updated on 31/12/2026 22:46:48 UTC
 <!--END_SECTION:waka-->
 
 </details>
